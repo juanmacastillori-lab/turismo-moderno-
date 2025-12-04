@@ -17,13 +17,11 @@
             transition: background-color .3s ease, color .3s ease;
         }
 
-        /* MODO OSCURO */
         body.dark-mode { background-color: #1c1c1c; color: #fff; }
         body.dark-mode .section { background-color: #2b2b2b; }
         body.dark-mode .destino,
         body.dark-mode .event { background-color: #3a3a3a; color: #fff; }
 
-        /* BOTÓN MODO OSCURO */
         .dark-mode-button {
             position: fixed;
             top: 20px;
@@ -93,26 +91,35 @@
             padding: 20px;
             margin-top: 40px;
         }
+
+        /* CHAT FLOTANTE */
+        #chat-widget {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 380px;
+            height: 500px;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+            z-index: 5000;
+        }
     </style>
 </head>
 
 <body>
 
-    <!-- BOTÓN MODO OSCURO -->
     <button class="dark-mode-button" onclick="toggleDarkMode()">🌙 Modo Oscuro</button>
 
-    <!-- HEADER -->
     <header>
         <h1>Explora Colombia</h1>
         <p>Los mejores destinos turísticos para tu próxima aventura</p>
     </header>
 
-    <!-- DESTINOS -->
     <section class="section">
         <h2>Destinos Turísticos</h2>
 
         <div class="destinos">
-            <!-- Medellín -->
             <div class="destino">
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4AT1EvJDeIr1bfjwedC_uY4cAmDUKlBFg4Q&s" alt="Medellín">
                 <div class="destino-info">
@@ -122,7 +129,6 @@
                 </div>
             </div>
 
-            <!-- Eje Cafetero -->
             <div class="destino">
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1EX4gTVJPvqmfpmpU6z0orP6Y8lGi6BkCcw&s" alt="Eje Cafetero">
                 <div class="destino-info">
@@ -132,7 +138,6 @@
                 </div>
             </div>
 
-            <!-- Cartagena -->
             <div class="destino">
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSioLGSc00T-NQ2_Yh5xCMSgsW9LZ8i7UHySw&s" alt="Cartagena">
                 <div class="destino-info">
@@ -142,7 +147,6 @@
                 </div>
             </div>
 
-            <!-- Barranquilla -->
             <div class="destino">
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8gVr-bafefATaVNAQNi4l5BRotc8SsFjNSA&s" alt="Barranquilla">
                 <div class="destino-info">
@@ -154,13 +158,10 @@
         </div>
     </section>
 
-    <!-- EVENTOS -->
     <section class="section">
         <h2>Eventos Culturales, Gastronómicos y Turísticos</h2>
 
         <div class="events">
-
-            <!-- Evento 1 -->
             <div class="event">
                 <div class="event-info">
                     <h3>Festival de la Salsa en Cali</h3>
@@ -169,7 +170,6 @@
                 </div>
             </div>
 
-            <!-- Evento 2 -->
             <div class="event">
                 <div class="event-info">
                     <h3>Carnaval de Barranquilla</h3>
@@ -178,7 +178,6 @@
                 </div>
             </div>
 
-            <!-- Evento 3 -->
             <div class="event">
                 <div class="event-info">
                     <h3>Festival Gastronómico de Bogotá</h3>
@@ -187,7 +186,6 @@
                 </div>
             </div>
 
-            <!-- Evento 4 -->
             <div class="event">
                 <div class="event-info">
                     <h3>Exposición Cultural en Medellín</h3>
@@ -195,17 +193,13 @@
                     <p class="price">COP $100,000</p>
                 </div>
             </div>
-
         </div>
     </section>
 
-    <!-- FORMULARIO CORRECTO -->
     <section class="section">
         <h2>Formulario de Contacto</h2>
 
-        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf0EgRArNL5eFXOm5A4h5elUsUCU-Ft6HrZEQi4DANMN2VqlA/viewform?embedded=true" frameborder="0" marginheight="0" marginwidth="0">
-            Cargando…
-        </iframe>
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf0EgRArNL5eFXOm5A4h5elUsUCU-Ft6HrZEQi4DANMN2VqlA/viewform?embedded=true">Cargando…</iframe>
     </section>
 
     <footer>
@@ -217,5 +211,9 @@
             document.body.classList.toggle("dark-mode");
         }
     </script>
+
+    <!-- CHAT FLOTANTE AÑADIDO -->
+    <iframe id="chat-widget" src="https://angelneira.app.n8n.cloud/webhook/828dfeba-25b4-4d79-98e5-5437d1104485/chat"></iframe>
+
 </body>
 </html>
